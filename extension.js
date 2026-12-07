@@ -265,7 +265,7 @@ export default class MaximizeWorkspaceHistory extends Extension {
             if (!this._getBool('move-window-when-fullscreen', true))
                 return;
         } else if (change === Meta.SizeChange.MAXIMIZE) {
-            if (!this._getBool('move-window-when-maximized', true))
+            if (!this._getBool('move-window-when-maximized', false))
                 return;
             // Tiled windows (full-area tiles without the Meta maximize bit)
             // must never be yanked to a new workspace.

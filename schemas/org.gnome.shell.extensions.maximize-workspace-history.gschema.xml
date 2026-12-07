@@ -9,7 +9,7 @@
       workspace, move it to an adjacent (or first-empty) workspace, macOS-style.</description>
     </key>
     <key type="b" name="move-window-when-maximized">
-      <default>true</default>
+      <default>false</default>
       <summary>Move window to a new workspace when it becomes maximized</summary>
       <description>When a window is maximized while other windows share its
       workspace, move it to an adjacent (or first-empty) workspace.

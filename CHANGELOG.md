@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 versioning follows the extension `version` in `metadata.json`.
 
+## [5] - 2026-12-07
+
+### Changed
+- **Maximize-hop off by default** — `move-window-when-maximized` schema
+  default changed from `true` to `false` (fullscreen-only by default).
+  `move-window-when-fullscreen` remains default `true`; the maximize
+  toggle remains available in `prefs.js` for opt-in re-enable. Schema
+  recompiled with `glib-compile-schemas` and redeployed; the
+  `extension.js` schema-missing fallback for this key is now also `false`.
+
 ## [4] - 2026-12-07
 
 macOS-parity placement and correctness rewrite (audited against live GNOME 50

@@ -4,7 +4,7 @@
   "uuid": "maximize-workspace-history@amancode22.github.com",
   "url": "https://github.com/m-faizan-tariq/maximize-workspace-history",
   "shell-version": ["45", "46", "47", "48", "49", "50"],
-  "version": 4,
+  "version": 5,
   "settings-schema": "org.gnome.shell.extensions.maximize-workspace-history",
   "gettext-domain": "maximize-workspace-history@amancode22.github.com"
 }
