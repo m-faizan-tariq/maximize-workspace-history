@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.maximize-workspace-history"
+          path="/org/gnome/shell/extensions/maximize-workspace-history/">
+    <key type="b" name="move-window-when-fullscreen">
+      <default>true</default>
+      <summary>Move window to a new workspace when it becomes fullscreen</summary>
+      <description>When a window enters fullscreen while other windows share its
+      workspace, move it to an adjacent (or first-empty) workspace, macOS-style.</description>
+    </key>
+    <key type="b" name="move-window-when-maximized">
+      <default>true</default>
+      <summary>Move window to a new workspace when it becomes maximized</summary>
+      <description>When a window is maximized while other windows share its
+      workspace, move it to an adjacent (or first-empty) workspace.
+      Tiled windows without the Meta maximize bit are never moved.</description>
+    </key>
+    <key type="b" name="return-on-close">
+      <default>true</default>
+      <summary>Return to the origin workspace when the window is closed</summary>
+      <description>When a moved window is closed while it is the sole window
+      on its workspace, activate the workspace it was originally moved from.</description>
+    </key>
+    <key name="placement" type="s">
+      <default>"adjacent"</default>
+      <summary>Placement of the target workspace</summary>
+      <description>"adjacent" inserts/uses the workspace immediately right of
+      the current one; "first-empty" reuses the first empty workspace.</description>
+    </key>
+    <key type="as" name="excluded-apps">
+      <default>["text-sniper", "text-sniper.desktop", "flameshot", "text-sniper-tray"]</default>
+      <summary>Excluded applications</summary>
+      <description>Windows whose WM_CLASS or app ID matches one of these
+      entries (case-insensitive) are never moved.</description>
+    </key>
+  </schema>
+</schemalist>
